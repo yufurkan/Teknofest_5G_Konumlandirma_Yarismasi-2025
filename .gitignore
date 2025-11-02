@@ -1,0 +1,15 @@
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+#----
+data/
+*.xlsx
+sfd/
+
+
+README.md
+#results/
+#models/
